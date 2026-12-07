@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rambopig06.github.io/bandeut/sitemap.xml
