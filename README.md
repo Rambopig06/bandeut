@@ -4,6 +4,8 @@
 
 **바로 써 보기: https://rambopig06.github.io/bandeut/**
 
+원본 코드와 테스트: https://github.com/Rambopig06/bandeut-source
+
 ![반듯 첫 화면](screenshot-home.png)
 
 ## 할 수 있는 것
@@ -31,4 +33,4 @@
 
 - 코드는 Claude Code와 함께 작성했습니다. 프레임워크 없이 JavaScript와 의존성 없는 빌드 스크립트로 만들었습니다
 - 규격 계산과 판정 로직은 따로 테스트를 만들어 확인했습니다
-- 이 저장소는 배포용 완성본(빌드 결과)입니다
+- 이 저장소는 배포용 완성본(빌드 결과)입니다. 원본 코드와 테스트는 [bandeut-source](https://github.com/Rambopig06/bandeut-source)에 있습니다
